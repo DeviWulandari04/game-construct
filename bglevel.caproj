@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2project>
+    <name>bglevel</name>
+    <description></description>
+    <version>1.0.0.0</version>
+    <author></author>
+    <author-email></author-email>
+    <author-website>http://</author-website>
+    <app-id>com.mycompany.myapp</app-id>
+    <unique-id>2m2oqhlgof90t</unique-id>
+    <saved-with-version>28000</saved-with-version>
+    <used-plugins>
+        <plugin author="Scirra" id="Particles" version="1">Particles</plugin>
+        <plugin author="Scirra" id="Sprite" version="1">Sprite</plugin>
+        <plugin author="Scirra" id="Touch" version="1">Touch</plugin>
+    </used-plugins>
+    <used-behaviors>
+        <behavior author="Scirra" id="DragnDrop" version="1">Drag &amp; Drop</behavior>
+        <behavior author="Scirra" id="Sin" version="1">Sine</behavior>
+    </used-behaviors>
+    <used-effects />
+    <configurations>
+        <configuration exporter-descname="HTML5" exporter-id="html5" name="HTML5" />
+    </configurations>
+    <window-size>
+        <width>1920</width>
+        <height>1080</height>
+    </window-size>
+    <pixel-rounding>0</pixel-rounding>
+    <preview-effects>1</preview-effects>
+    <first-layout>menu</first-layout>
+    <use-loader-layout>0</use-loader-layout>
+    <configuration-settings>
+        <prop name="Clear background">Yes</prop>
+        <prop name="Enable WebGL">On</prop>
+        <prop name="Fullscreen in browser">Letterbox scale</prop>
+        <prop name="Fullscreen scaling">High quality</prop>
+        <prop name="Loader style">Progress bar &amp; logo</prop>
+        <prop name="Orientations">Landscape</prop>
+        <prop name="Pause on unfocus">No</prop>
+        <prop name="Physics engine">Box2D asm.js</prop>
+        <prop name="Preview browser">(default)</prop>
+        <prop name="Sampling">Linear</prop>
+        <prop name="Use high-DPI display">Yes</prop>
+    </configuration-settings>
+    <object-folder>
+        <object-type name="bgmenu" sid="393111428318070">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="614107086454945" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\main menu.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="play" sid="704951262629936">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="948863871175000">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="505830211412706" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\play.png">
+                        <collision-poly>
+                            <point x="0.0110153" y="0.0388514" />
+                            <point x="0.5" y="0" />
+                            <point x="0.988985" y="0.0388514" />
+                            <point x="0.988985" y="0.961149" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0110153" y="0.961149" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite" sid="364285789646794">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="473393670245351" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\bg level.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="hewan" sid="322628539119464">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="check" sid="904926466187451" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="DragDrop" sid="464014684143250">
+                    <behavior id="DragnDrop" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="12" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="955701767916316" speed="0">
+                    <frame duration="1" hotspotX="0.500436" hotspotY="0.500456" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H1.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H2.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.500447" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H3.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H4.png" />
+                    <frame duration="1" hotspotX="0.500517" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H5.png" />
+                    <frame duration="1" hotspotX="0.500449" hotspotY="0.500432" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H6.png" />
+                    <frame duration="1" hotspotX="0.5006" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H7.png" />
+                    <frame duration="1" hotspotX="0.500513" hotspotY="0.500416" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H8.png" />
+                    <frame duration="1" hotspotX="0.500373" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H9.png" />
+                    <frame duration="1" hotspotX="0.500357" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H10.png" />
+                    <frame duration="1" hotspotX="0.500375" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H11.png" />
+                    <frame duration="1" hotspotX="0.500375" hotspotY="0.50045" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\H12.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="bayangan" sid="726562025332801">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="check" sid="506510500470862" type="number" />
+            </instance-variables>
+            <animation-folder>
+                <animation framecount="12" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="996158644613845" speed="0">
+                    <frame duration="1" hotspotX="0.500436" hotspotY="0.500456" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B1.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.50047" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B2.png" />
+                    <frame duration="1" hotspotX="0.500505" hotspotY="0.500463" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B3.png" />
+                    <frame duration="1" hotspotX="0.500402" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B4.png" />
+                    <frame duration="1" hotspotX="0.500517" hotspotY="0.500382" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B5.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.500441" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B6.png" />
+                    <frame duration="1" hotspotX="0.5006" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B7.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.500416" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B8.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B9.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B10.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B11.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\B12.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Particles" sid="835878429253620">
+            <plugin id="Particles" />
+            <texture original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\particle 1.png" />
+        </object-type>
+        <object-type name="Sprite2" sid="272598533309865">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="use" sid="167471389726977" type="boolean" />
+            </instance-variables>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="171688491549114" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Touch" sid="287595606729185">
+            <plugin id="Touch" />
+        </object-type>
+        <object-type name="Sprite3" sid="441484932116761">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="176154134704307" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="goodjob" sid="513128618270107">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="634553152588906">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="702845935633029" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.500384" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\good job.png">
+                        <collision-poly>
+                            <point x="0.202525" y="0.283628" />
+                            <point x="0.5" y="0" />
+                            <point x="0.797475" y="0.283628" />
+                            <point x="0.983535" y="0.499616" />
+                            <point x="0.917124" y="0.883935" />
+                            <point x="0.5" y="0.992314" />
+                            <point x="0.082876" y="0.883935" />
+                            <point x="0.0164654" y="0.499616" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="next" sid="357363977225235">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="189993279211340">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="343208869124484" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\USER\Documents\foto game\asset game bentuk hewan\next.png">
+                        <collision-poly>
+                            <point x="0.0103417" y="0.0363924" />
+                            <point x="0.5" y="0.00158228" />
+                            <point x="0.989658" y="0.0363924" />
+                            <point x="0.989658" y="0.963608" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0103417" y="0.963608" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+    </object-folder>
+    <families />
+    <layout-folder>
+        <layout>menu.xml</layout>
+        <layout>level 1.xml</layout>
+        <layout>level 2.xml</layout>
+        <layout>level 3.xml</layout>
+    </layout-folder>
+    <event-folder>
+        <event-sheet>Event menu.xml</event-sheet>
+        <event-sheet>Event level 1.xml</event-sheet>
+    </event-folder>
+    <global-instances>
+        <global-instance type="Touch" uid="16">
+            <properties>
+                <use-mouse-input>Yes</use-mouse-input>
+            </properties>
+        </global-instance>
+    </global-instances>
+    <sounds-folder />
+    <music-folder />
+    <files-folder>
+        <file-folder name="Icons">
+            <file name="icon-16.png" />
+            <file name="icon-32.png" />
+            <file name="icon-114.png" />
+            <file name="icon-128.png" />
+            <file name="icon-256.png" />
+            <file name="loading-logo.png" />
+        </file-folder>
+    </files-folder>
+</c2project>
